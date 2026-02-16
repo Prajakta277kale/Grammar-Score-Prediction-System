@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grammar Score Predictor</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+        <div class="card">
+
+            <h1>🎯 Grammar Score Predictor</h1>
+
+            <!-- 🎤 Recording -->
+            <div class="section">
+                <h3>Live Recording</h3>
+                <button id="startBtn">Start Recording</button>
+                <button id="stopBtn">Stop Recording</button>
+            </div>
+
+            <!-- 📂 Upload -->
+            <div class="section">
+                <h3>Upload Audio</h3>
+                <input type="file" id="audioFile" accept="audio/*">
+            </div>
+
+            <!-- ✅ Check Button -->
+            <button id="checkBtn">Check Score</button>
+
+            <!-- 📊 Result -->
+            <div id="result"></div>
+
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
